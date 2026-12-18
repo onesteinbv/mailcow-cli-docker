@@ -1,2 +1,2 @@
-git+https://github.com./onesteinbv/python-mailcow.git
+git+https://github.com/onesteinbv/python-mailcow.git
 click==8.1.7
